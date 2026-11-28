@@ -2,3 +2,4 @@
 # ni code, ni nom, ni téléphone (ce dépôt est public). Empreinte = licence.empreinte("XXXXX-XXXXX").
 # Bloquer : ajouter la ligne. Débloquer : la retirer. Le robot signe et publie la liste ; les programmes la lisent
 # à chaque lancement. Un nouveau code (renouvellement, prolongation d'essai) n'est pas bloqué.
+79160b5923fa6e7bc31fa286
