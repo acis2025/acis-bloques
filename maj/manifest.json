@@ -1,21 +1,21 @@
 {
- "version": "1.9.7",
+ "version": "1.9.8",
  "date": "2026-12-07",
- "notes": "Calage mesuré sur les gros plans : cases du RIB du haut décalées vers la droite, RIB haut et bas remontés, tireur remonté dans sa case, lieu et dates du bas remontés.",
- "size": 116128918,
- "sha256": "e607c7e93924496a7834ba4af66744d514a23f3b28b1c6bebd29e0ae1e2dfc4d",
+ "notes": "Onglet « Formats de traite » complet : flèches, gras, police, cases du RIB, textes fixes, retour au format d'origine. La mise en page est enregistrée sur chaque PC séparément et les mises à jour ne l'effacent pas.",
+ "size": 116225630,
+ "sha256": "9308ae982d9785c784710968033967eef1c8f314fbec80d46a4e4b5b6959f811",
  "parts": [
   {
-   "name": "GestionTraite-1.9.7.part00",
+   "name": "GestionTraite-1.9.8.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.7.part01",
+   "name": "GestionTraite-1.9.8.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.7.part02",
-   "size": 26128918
+   "name": "GestionTraite-1.9.8.part02",
+   "size": 26225630
   }
  ]
 }
