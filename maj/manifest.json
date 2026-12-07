@@ -1,21 +1,21 @@
 {
- "version": "1.7.0",
+ "version": "1.8.0",
  "date": "2026-12-07",
- "notes": "Numéro de série par société (essai 15 jours), mises à jour et réparation en ligne, impression identique à ImprimeCheque.",
- "size": 116111926,
- "sha256": "a9b91214564a8c9268031d5e88b3931de03738519fc5ab4c61c5ba5e17f16714",
+ "notes": "Calage de l'impression corrigé (page Lettre US, bord gauche 10,5 mm).",
+ "size": 116093630,
+ "sha256": "1d39637d8c8642b4117f06341d8722a5075130900cf0f974f7b25488e00bc962",
  "parts": [
   {
-   "name": "GestionTraite-1.7.0.part00",
+   "name": "GestionTraite-1.8.0.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.7.0.part01",
+   "name": "GestionTraite-1.8.0.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.7.0.part02",
-   "size": 26111926
+   "name": "GestionTraite-1.8.0.part02",
+   "size": 26093630
   }
  ]
 }
