@@ -1,21 +1,21 @@
 {
- "version": "1.9.0",
+ "version": "1.9.1",
  "date": "2026-12-07",
- "notes": "Impression identique à ImprimeCheque (A4, traite debout, texte tourné). Mise à jour plus fiable. Réglages ciblés par client.",
- "size": 116206961,
- "sha256": "5e972233200784b935f9bb3b114936fb9bce3917fc87e0336cd321b909506faf",
+ "notes": "RIB découpé dans les cases (code établissement, agence, compte, clé). Nom et adresse du tiré recalés dans leur case.",
+ "size": 116139040,
+ "sha256": "c915006b4b29c0d6d6d9fccea42af7bf62841fd14c202338a115cec9f738d8b9",
  "parts": [
   {
-   "name": "GestionTraite-1.9.0.part00",
+   "name": "GestionTraite-1.9.1.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.0.part01",
+   "name": "GestionTraite-1.9.1.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.0.part02",
-   "size": 26206961
+   "name": "GestionTraite-1.9.1.part02",
+   "size": 26139040
   }
  ]
 }
