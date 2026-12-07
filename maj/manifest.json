@@ -1,21 +1,21 @@
 {
- "version": "1.8.0",
+ "version": "1.9.0",
  "date": "2026-12-07",
- "notes": "Calage de l'impression corrigé (page Lettre US, bord gauche 10,5 mm).",
- "size": 116093630,
- "sha256": "1d39637d8c8642b4117f06341d8722a5075130900cf0f974f7b25488e00bc962",
+ "notes": "Impression identique à ImprimeCheque (A4, traite debout, texte tourné). Mise à jour plus fiable. Réglages ciblés par client.",
+ "size": 116206961,
+ "sha256": "5e972233200784b935f9bb3b114936fb9bce3917fc87e0336cd321b909506faf",
  "parts": [
   {
-   "name": "GestionTraite-1.8.0.part00",
+   "name": "GestionTraite-1.9.0.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.8.0.part01",
+   "name": "GestionTraite-1.9.0.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.8.0.part02",
-   "size": 26093630
+   "name": "GestionTraite-1.9.0.part02",
+   "size": 26206961
   }
  ]
 }
