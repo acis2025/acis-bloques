@@ -1,21 +1,21 @@
 {
- "version": "1.9.5",
+ "version": "1.9.6",
  "date": "2026-12-07",
- "notes": "RIB en 4 cases en haut et en bas : 07, 700, n° de compte étalé sur toute sa case, clé.",
- "size": 116150979,
- "sha256": "a61230a25073006b31b0496f48590d1eda85bdd62379f2ad3d9a97eef0795537",
+ "notes": "RIB en 4 cases (haut et bas) et remonté, 2e montant, « Payer à l'ordre de », tiré et domiciliation remontés.",
+ "size": 116122334,
+ "sha256": "858ff485769092dbcf603e028fad651bfe650fd2c96760457af13e928b015363",
  "parts": [
   {
-   "name": "GestionTraite-1.9.5.part00",
+   "name": "GestionTraite-1.9.6.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.5.part01",
+   "name": "GestionTraite-1.9.6.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.5.part02",
-   "size": 26150979
+   "name": "GestionTraite-1.9.6.part02",
+   "size": 26122334
   }
  ]
 }
