@@ -1,21 +1,21 @@
 {
- "version": "1.9.1",
+ "version": "1.9.2",
  "date": "2026-12-07",
- "notes": "RIB découpé dans les cases (code établissement, agence, compte, clé). Nom et adresse du tiré recalés dans leur case.",
- "size": 116139040,
- "sha256": "c915006b4b29c0d6d6d9fccea42af7bf62841fd14c202338a115cec9f738d8b9",
+ "notes": "Tireur centré dans sa case, « Payer à l'ordre de » en taille normale, montants longs non coupés. RIB dans les cases, tiré recalé.",
+ "size": 116155881,
+ "sha256": "8295cab3af59cb8ce4c96d3097e49f70491baf493d04d55142a948d17dc5242d",
  "parts": [
   {
-   "name": "GestionTraite-1.9.1.part00",
+   "name": "GestionTraite-1.9.2.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.1.part01",
+   "name": "GestionTraite-1.9.2.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.1.part02",
-   "size": 26139040
+   "name": "GestionTraite-1.9.2.part02",
+   "size": 26155881
   }
  ]
 }
