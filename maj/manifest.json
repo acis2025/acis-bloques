@@ -1,21 +1,21 @@
 {
- "version": "1.9.6",
+ "version": "1.9.7",
  "date": "2026-12-07",
- "notes": "RIB en 4 cases (haut et bas) et remonté, 2e montant, « Payer à l'ordre de », tiré et domiciliation remontés.",
- "size": 116122334,
- "sha256": "858ff485769092dbcf603e028fad651bfe650fd2c96760457af13e928b015363",
+ "notes": "Calage mesuré sur les gros plans : cases du RIB du haut décalées vers la droite, RIB haut et bas remontés, tireur remonté dans sa case, lieu et dates du bas remontés.",
+ "size": 116128918,
+ "sha256": "e607c7e93924496a7834ba4af66744d514a23f3b28b1c6bebd29e0ae1e2dfc4d",
  "parts": [
   {
-   "name": "GestionTraite-1.9.6.part00",
+   "name": "GestionTraite-1.9.7.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.6.part01",
+   "name": "GestionTraite-1.9.7.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.6.part02",
-   "size": 26122334
+   "name": "GestionTraite-1.9.7.part02",
+   "size": 26128918
   }
  ]
 }
