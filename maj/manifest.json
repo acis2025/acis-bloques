@@ -1,21 +1,21 @@
 {
- "version": "1.9.4",
+ "version": "1.9.5",
  "date": "2026-12-07",
- "notes": "RIB placé dans ses cases comme sur la traite modèle (haut et bas).",
- "size": 116160045,
- "sha256": "18dd4ae620db7dfc7367c25e906a40e7a8d557864e616ae73898d4e426b6c7b2",
+ "notes": "RIB en 4 cases en haut et en bas : 07, 700, n° de compte étalé sur toute sa case, clé.",
+ "size": 116150979,
+ "sha256": "a61230a25073006b31b0496f48590d1eda85bdd62379f2ad3d9a97eef0795537",
  "parts": [
   {
-   "name": "GestionTraite-1.9.4.part00",
+   "name": "GestionTraite-1.9.5.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.4.part01",
+   "name": "GestionTraite-1.9.5.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.4.part02",
-   "size": 26160045
+   "name": "GestionTraite-1.9.5.part02",
+   "size": 26150979
   }
  ]
 }
