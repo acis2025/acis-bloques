@@ -1,21 +1,21 @@
 {
- "version": "1.9.8",
+ "version": "1.9.9",
  "date": "2026-12-07",
- "notes": "Onglet « Formats de traite » complet : flèches, gras, police, cases du RIB, textes fixes, retour au format d'origine. La mise en page est enregistrée sur chaque PC séparément et les mises à jour ne l'effacent pas.",
- "size": 116225630,
- "sha256": "9308ae982d9785c784710968033967eef1c8f314fbec80d46a4e4b5b6959f811",
+ "notes": "Suppression définitive des traites (une par une ou la sélection), avec confirmation. Garde la mise en page propre à chaque PC.",
+ "size": 116146112,
+ "sha256": "3b9bb04be0f140ad6f35d31315041490bc77834b634d4794afca3b48189bb47d",
  "parts": [
   {
-   "name": "GestionTraite-1.9.8.part00",
+   "name": "GestionTraite-1.9.9.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.8.part01",
+   "name": "GestionTraite-1.9.9.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.8.part02",
-   "size": 26225630
+   "name": "GestionTraite-1.9.9.part02",
+   "size": 26146112
   }
  ]
 }
