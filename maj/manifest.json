@@ -1,21 +1,21 @@
 {
- "version": "1.9.3",
+ "version": "1.9.4",
  "date": "2026-12-07",
- "notes": "RIB imprimé comme ImprimeCheque, en une ligne sous le libellé. Mise à jour plus fiable.",
- "size": 116181411,
- "sha256": "b3336ebcf35da6412a37ac43dda734646cd5eef5b70c6f5eff4ad9da298edd5e",
+ "notes": "RIB placé dans ses cases comme sur la traite modèle (haut et bas).",
+ "size": 116160045,
+ "sha256": "18dd4ae620db7dfc7367c25e906a40e7a8d557864e616ae73898d4e426b6c7b2",
  "parts": [
   {
-   "name": "GestionTraite-1.9.3.part00",
+   "name": "GestionTraite-1.9.4.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.3.part01",
+   "name": "GestionTraite-1.9.4.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.3.part02",
-   "size": 26181411
+   "name": "GestionTraite-1.9.4.part02",
+   "size": 26160045
   }
  ]
 }
