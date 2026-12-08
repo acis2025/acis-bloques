@@ -1,21 +1,21 @@
 {
- "version": "1.9.14",
+ "version": "1.9.15",
  "date": "2026-12-08",
- "notes": "Nom du cédant fixe dans « Mes informations », pré-rempli sur chaque nouvelle traite.",
- "size": 116127294,
- "sha256": "90f4bb6844b42080758e1472b2617741e09fa4fe6e0b3918f00d4c70134b7810",
+ "notes": "Cédant fixe dans « Mes informations ». Le bénéficiaire (« payer à l'ordre de ») remplit aussi la case Tireur : une seule saisie.",
+ "size": 116217704,
+ "sha256": "4afab01983a226c5d8d2f618c58a97b3fdfd67152ba5700530a279e5b7aea330",
  "parts": [
   {
-   "name": "GestionTraite-1.9.14.part00",
+   "name": "GestionTraite-1.9.15.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.14.part01",
+   "name": "GestionTraite-1.9.15.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.14.part02",
-   "size": 26127294
+   "name": "GestionTraite-1.9.15.part02",
+   "size": 26217704
   }
  ]
 }
