@@ -1,21 +1,21 @@
 {
- "version": "1.9.15",
+ "version": "1.9.16",
  "date": "2026-12-08",
- "notes": "Cédant fixe dans « Mes informations ». Le bénéficiaire (« payer à l'ordre de ») remplit aussi la case Tireur : une seule saisie.",
- "size": 116217704,
- "sha256": "4afab01983a226c5d8d2f618c58a97b3fdfd67152ba5700530a279e5b7aea330",
+ "notes": "Nouvelle traite en 2 cases : montant et échéance en jours. Le reste vient de « Mes informations » et de la traite précédente, modifiable dans « Plus de détails ».",
+ "size": 116171157,
+ "sha256": "d2eb5f6f27c37f695851d7ac6b52091da7f847a72b8c4bb536ce41b7d1cefa11",
  "parts": [
   {
-   "name": "GestionTraite-1.9.15.part00",
+   "name": "GestionTraite-1.9.16.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.15.part01",
+   "name": "GestionTraite-1.9.16.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.15.part02",
-   "size": 26217704
+   "name": "GestionTraite-1.9.16.part02",
+   "size": 26171157
   }
  ]
 }
