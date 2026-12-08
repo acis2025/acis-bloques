@@ -1,21 +1,21 @@
 {
- "version": "1.9.10",
+ "version": "1.9.11",
  "date": "2026-12-08",
- "notes": "La mise en page est enregistrée dans un fichier de ce PC, avec un bouton « Enregistrer la mise en page » et une confirmation. Le programme ne s'ouvre plus deux fois.",
- "size": 116125278,
- "sha256": "fa206bc107472d505cc7c4a99c11974ccbc6043384487bf9f03c48e8a91edfbf",
+ "notes": "Nouveau champ « Nom du cédant » dans la saisie, imprimé dans sa case (position réglable dans Formats de traite).",
+ "size": 116204735,
+ "sha256": "54eb205ea1822ce3ef24fc8f9a2e4dcc4334f66e6e37ba0c7ec093e0b3e03227",
  "parts": [
   {
-   "name": "GestionTraite-1.9.10.part00",
+   "name": "GestionTraite-1.9.11.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.10.part01",
+   "name": "GestionTraite-1.9.11.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.10.part02",
-   "size": 26125278
+   "name": "GestionTraite-1.9.11.part02",
+   "size": 26204735
   }
  ]
 }
