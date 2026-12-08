@@ -1,21 +1,21 @@
 {
- "version": "1.9.9",
- "date": "2026-12-07",
- "notes": "Suppression définitive des traites (une par une ou la sélection), avec confirmation. Garde la mise en page propre à chaque PC.",
- "size": 116146112,
- "sha256": "3b9bb04be0f140ad6f35d31315041490bc77834b634d4794afca3b48189bb47d",
+ "version": "1.9.10",
+ "date": "2026-12-08",
+ "notes": "La mise en page est enregistrée dans un fichier de ce PC, avec un bouton « Enregistrer la mise en page » et une confirmation. Le programme ne s'ouvre plus deux fois.",
+ "size": 116125278,
+ "sha256": "fa206bc107472d505cc7c4a99c11974ccbc6043384487bf9f03c48e8a91edfbf",
  "parts": [
   {
-   "name": "GestionTraite-1.9.9.part00",
+   "name": "GestionTraite-1.9.10.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.9.part01",
+   "name": "GestionTraite-1.9.10.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.9.part02",
-   "size": 26146112
+   "name": "GestionTraite-1.9.10.part02",
+   "size": 26125278
   }
  ]
 }
