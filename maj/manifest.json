@@ -1,21 +1,21 @@
 {
- "version": "1.9.20",
+ "version": "1.9.21",
  "date": "2026-12-08",
- "notes": "Blocage ou activation d'une licence à distance par A.C.I.S Sfax. Mention © 2026 A.C.I.S Sfax – Tous droits réservés.",
- "size": 116159543,
- "sha256": "f44358768969d805b9a5b4b1c8cf2cb1cfa911e44811841afef7855287ccc705",
+ "notes": "Correction : un client débloqué par A.C.I.S Sfax se débloque bien (au lancement, toutes les heures ou avec « Rechercher une mise à jour »).",
+ "size": 116217731,
+ "sha256": "2568fdd9f2d4cb94724ca8daae2ab573f2f5742ec432d03fb076ff9ce28abc2c",
  "parts": [
   {
-   "name": "GestionTraite-1.9.20.part00",
+   "name": "GestionTraite-1.9.21.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.20.part01",
+   "name": "GestionTraite-1.9.21.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.20.part02",
-   "size": 26159543
+   "name": "GestionTraite-1.9.21.part02",
+   "size": 26217731
   }
  ]
 }
