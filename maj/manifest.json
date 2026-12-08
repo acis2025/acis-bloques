@@ -1,21 +1,21 @@
 {
- "version": "1.9.11",
+ "version": "1.9.12",
  "date": "2026-12-08",
- "notes": "Nouveau champ « Nom du cédant » dans la saisie, imprimé dans sa case (position réglable dans Formats de traite).",
- "size": 116204735,
- "sha256": "54eb205ea1822ce3ef24fc8f9a2e4dcc4334f66e6e37ba0c7ec093e0b3e03227",
+ "notes": "Échéance en jours (1 à 365), bénéficiaire fixe dans Mes informations, case du tiré laissée vide pour le tampon, nom du cédant.",
+ "size": 116165186,
+ "sha256": "86916afd5063f29efc7a1134f15e6fb8a70606b79fc2b6e9039eeba43db926dd",
  "parts": [
   {
-   "name": "GestionTraite-1.9.11.part00",
+   "name": "GestionTraite-1.9.12.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.11.part01",
+   "name": "GestionTraite-1.9.12.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.11.part02",
-   "size": 26204735
+   "name": "GestionTraite-1.9.12.part02",
+   "size": 26165186
   }
  ]
 }
