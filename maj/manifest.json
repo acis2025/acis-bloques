@@ -1,21 +1,21 @@
 {
- "version": "1.9.13",
+ "version": "1.9.14",
  "date": "2026-12-08",
- "notes": "Nouvelle traite simplifiée (cases essentielles + aide, le reste dans « Plus de détails »). Formats de traite simplifié en 3 étapes, réglages avancés à part.",
- "size": 116196018,
- "sha256": "cdfdbab310d997770ef7d8f8aad4c4e124181117b3666875d39e70da6b5d7f54",
+ "notes": "Nom du cédant fixe dans « Mes informations », pré-rempli sur chaque nouvelle traite.",
+ "size": 116127294,
+ "sha256": "90f4bb6844b42080758e1472b2617741e09fa4fe6e0b3918f00d4c70134b7810",
  "parts": [
   {
-   "name": "GestionTraite-1.9.13.part00",
+   "name": "GestionTraite-1.9.14.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.13.part01",
+   "name": "GestionTraite-1.9.14.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.13.part02",
-   "size": 26196018
+   "name": "GestionTraite-1.9.14.part02",
+   "size": 26127294
   }
  ]
 }
