@@ -1,21 +1,21 @@
 {
- "version": "1.9.12",
+ "version": "1.9.13",
  "date": "2026-12-08",
- "notes": "Échéance en jours (1 à 365), bénéficiaire fixe dans Mes informations, case du tiré laissée vide pour le tampon, nom du cédant.",
- "size": 116165186,
- "sha256": "86916afd5063f29efc7a1134f15e6fb8a70606b79fc2b6e9039eeba43db926dd",
+ "notes": "Nouvelle traite simplifiée (cases essentielles + aide, le reste dans « Plus de détails »). Formats de traite simplifié en 3 étapes, réglages avancés à part.",
+ "size": 116196018,
+ "sha256": "cdfdbab310d997770ef7d8f8aad4c4e124181117b3666875d39e70da6b5d7f54",
  "parts": [
   {
-   "name": "GestionTraite-1.9.12.part00",
+   "name": "GestionTraite-1.9.13.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.12.part01",
+   "name": "GestionTraite-1.9.13.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.12.part02",
-   "size": 26165186
+   "name": "GestionTraite-1.9.13.part02",
+   "size": 26196018
   }
  ]
 }
