@@ -1,21 +1,21 @@
 {
- "version": "1.9.19",
+ "version": "1.9.20",
  "date": "2026-12-08",
- "notes": "Le nom et l'adresse du tiré effacés restent vides sur les traites suivantes, jusqu'à ce qu'on les retape.",
- "size": 116163144,
- "sha256": "72f280e6f6bd9135ad08f7b9698495272ade2f2b18c03e4d073c0dd69c922755",
+ "notes": "Blocage ou activation d'une licence à distance par A.C.I.S Sfax. Mention © 2026 A.C.I.S Sfax – Tous droits réservés.",
+ "size": 116159543,
+ "sha256": "f44358768969d805b9a5b4b1c8cf2cb1cfa911e44811841afef7855287ccc705",
  "parts": [
   {
-   "name": "GestionTraite-1.9.19.part00",
+   "name": "GestionTraite-1.9.20.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.19.part01",
+   "name": "GestionTraite-1.9.20.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.19.part02",
-   "size": 26163144
+   "name": "GestionTraite-1.9.20.part02",
+   "size": 26159543
   }
  ]
 }
