@@ -1,21 +1,21 @@
 {
- "version": "1.9.18",
+ "version": "1.9.19",
  "date": "2026-12-08",
- "notes": "Nouvelle traite : N° de traite, montant et échéance en jours. Le numéro suivant est proposé automatiquement.",
- "size": 116134013,
- "sha256": "264541831d22fd1be330e718fde9e066d67e6227179ca921041849a7720643f8",
+ "notes": "Le nom et l'adresse du tiré effacés restent vides sur les traites suivantes, jusqu'à ce qu'on les retape.",
+ "size": 116163144,
+ "sha256": "72f280e6f6bd9135ad08f7b9698495272ade2f2b18c03e4d073c0dd69c922755",
  "parts": [
   {
-   "name": "GestionTraite-1.9.18.part00",
+   "name": "GestionTraite-1.9.19.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.18.part01",
+   "name": "GestionTraite-1.9.19.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.18.part02",
-   "size": 26134013
+   "name": "GestionTraite-1.9.19.part02",
+   "size": 26163144
   }
  ]
 }
