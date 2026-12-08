@@ -1,21 +1,21 @@
 {
- "version": "1.9.16",
+ "version": "1.9.17",
  "date": "2026-12-08",
- "notes": "Nouvelle traite en 2 cases : montant et échéance en jours. Le reste vient de « Mes informations » et de la traite précédente, modifiable dans « Plus de détails ».",
- "size": 116171157,
- "sha256": "d2eb5f6f27c37f695851d7ac6b52091da7f847a72b8c4bb536ce41b7d1cefa11",
+ "notes": "La case « laisser vide le tiré » et le nom du tireur/bénéficiaire sont mémorisés pour les traites suivantes.",
+ "size": 116107848,
+ "sha256": "4bdb0c8bffdb1161f07fa0e4e43dc029f6332c0de0d59082e69b32cd76cdd113",
  "parts": [
   {
-   "name": "GestionTraite-1.9.16.part00",
+   "name": "GestionTraite-1.9.17.part00",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.16.part01",
+   "name": "GestionTraite-1.9.17.part01",
    "size": 45000000
   },
   {
-   "name": "GestionTraite-1.9.16.part02",
-   "size": 26171157
+   "name": "GestionTraite-1.9.17.part02",
+   "size": 26107848
   }
  ]
 }
